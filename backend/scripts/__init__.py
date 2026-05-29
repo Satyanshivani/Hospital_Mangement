@@ -1,0 +1,1 @@
+from scripts.init_db import database_creation

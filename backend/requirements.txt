@@ -1,0 +1,7 @@
+flask
+flask_sqlalchemy
+flask_security
+flask-restful
+dotenv
+argon2_cffi
+flask_cors
